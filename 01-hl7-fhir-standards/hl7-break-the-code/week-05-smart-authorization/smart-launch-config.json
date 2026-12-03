@@ -1,0 +1,7 @@
+{
+  "client_id": "rural-hub-emergency-handoff-client",
+  "launch_mode": "launch-standalone",
+  "pkce_method": "S256",
+  "fhir_version": "4.0.1",
+  "scope": "launch/patient openid fhirUser patient/Patient.rs patient/Observation.rs patient/Condition.rs patient/MedicationRequest.rs patient/AllergyIntolerance.rs"
+}
