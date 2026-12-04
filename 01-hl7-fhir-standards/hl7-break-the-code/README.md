@@ -21,6 +21,7 @@ Executive portfolio documenting hands-on healthcare interoperability engineering
 | [**Week 5: SMART Authorization**](./week-05-smart-authorization/) | OAuth 2.0, OIDC, PKCE (`S256`) & Least-Privilege Scopes | `README.md`, `smart-launch-config.json` | Complete |
 | [**Week 6: Policy & SHL Governance**](./week-06-policy-and-shl-governance/) | HIPAA Privacy, Consent & SMART Health Links (SHL) | `README.md` | Complete |
 | [**Week 7: Rural Handoff Architecture**](./week-07-rural-handoff-architecture/) | SMART on FHIR R4 App Fork, GitHub Pages & Clinical Mapping | [`fch98/rural-hub-emergency-handoff`](https://github.com/fch98/rural-hub-emergency-handoff) · [Live App](https://fch98.github.io/rural-hub-emergency-handoff/) | Complete |
+| [**Week 8: SMART Launch Validation**](./week-08-smart-app-launch-validation/) | Standalone OAuth 2.0 Sandbox Launch, SHL QR Verification & UX Review | `README.md` · [Live App](https://fch98.github.io/rural-hub-emergency-handoff/) | Complete |
 
 ---
 
@@ -39,5 +40,7 @@ hl7-break-the-code/
 │   └── README.md
 ├── week-06-policy-and-shl-governance/     # HIPAA governance & SMART Health Link architecture
 │   └── README.md
-└── week-07-rural-handoff-architecture/    # Rural-to-Hub Emergency Transfer app design & live deployment
+├── week-07-rural-handoff-architecture/    # Rural-to-Hub Emergency Transfer app design & live deployment
+│    └── README.md
+├── week-08-smart-app-launch-validation/   # Standalone OAuth 2.0 sandbox validation & UX review
     └── README.md
